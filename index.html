@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Base64 Encoder & Decoder</title>
+    <meta name="description" content="A simple, elegant Base64 Encoder and Decoder with a clean editorial interface.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="top-nav">
+        <div class="logo">Base64 Tool</div>
+    </header>
+
+    <main>
+        <section class="hero-band">
+            <h1 class="display-lg">Base64 Encoder / Decoder</h1>
+            <p>Convert your text to Base64 encoding or decode it back to readable format instantly. Secure, fast, and entirely in your browser.</p>
+        </section>
+
+        <section class="tool-container">
+            <div class="demo-card">
+                <div class="input-group">
+                    <label class="label-md" for="inputText">Input</label>
+                    <textarea id="inputText" placeholder="Paste your text or Base64 string here..."></textarea>
+                </div>
+
+                <div class="action-row">
+                    <button id="encodeBtn" class="button-primary">Encode to Base64</button>
+                    <button id="decodeBtn" class="button-secondary">Decode from Base64</button>
+                    <button id="clearBtn" class="button-secondary btn-right">Clear</button>
+                </div>
+
+                <div class="output-group">
+                    <div class="output-header">
+                        <label class="label-md" for="outputText">Output</label>
+                        <button id="copyBtn" class="text-link">Copy to clipboard</button>
+                    </div>
+                    <textarea id="outputText" readonly placeholder="Result will appear here..."></textarea>
+                </div>
+            </div>
+            
+            <div class="signature-card">
+                <h2 class="display-md">Production conversions in prototype speed</h2>
+                <p class="body-md">Transform data seamlessly without friction.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Base64 Tool. Minimalist editorial design.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
